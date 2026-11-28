@@ -1,0 +1,889 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ACreative Private Document Area 1.0.0\n"
+"Report-Msgid-Bugs-To: https://a-creativestudio.com/\n"
+"POT-Creation-Date: 2026-11-09 05:55+0000\n"
+"PO-Revision-Date: 2026-11-09 05:55+0000\n"
+"Last-Translator: A-Creative Studio\n"
+"Language-Team: A-Creative Studio\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: acreative-private-document-area\n"
+
+#: acreative-private-document-area.php
+msgid "<strong>ACreative Private Document Area</strong> was not loaded because another version of the plugin (ACreative Private Document Area Pro) is already active. Please deactivate one of them."
+msgstr "<strong>ACreative Private Document Area</strong> non è stato caricato perché è già attiva un'altra versione del plugin (ACreative Private Document Area Pro). Disattiva una delle due."
+
+#: acreative-private-document-area.php includes/class-acsarea-admin.php
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: acreative-private-document-area.php includes/class-acsarea-admin.php
+msgid "Upgrade to Pro"
+msgstr "Passa a Pro"
+
+#: acreative-private-document-area.php includes/class-acsarea-frontend.php includes/widgets/class-acsarea-widget-login.php
+msgid "Log in"
+msgstr "Accedi"
+
+#: acreative-private-document-area.php
+msgid "Private Area"
+msgstr "Area Riservata"
+
+#: acreative-private-document-area.php includes/class-acsarea-frontend.php includes/widgets/class-acsarea-widget-account.php
+msgid "My account"
+msgstr "Il mio account"
+
+#: acreative-private-document-area.php includes/class-acsarea-frontend.php includes/widgets/class-acsarea-widget-register.php
+msgid "Sign up"
+msgstr "Registrati"
+
+#: acreative-private-document-area.php
+msgctxt "page slug"
+msgid "login"
+msgstr "accedi"
+
+#: acreative-private-document-area.php
+msgctxt "page slug"
+msgid "private-area"
+msgstr "area-riservata"
+
+#: acreative-private-document-area.php
+msgctxt "page slug"
+msgid "my-account"
+msgstr "il-mio-account"
+
+#: acreative-private-document-area.php
+msgctxt "page slug"
+msgid "sign-up"
+msgstr "registrati"
+
+#: includes/class-acsarea-admin.php
+msgid "Private Documents"
+msgstr "Documenti riservati"
+
+#: includes/class-acsarea-admin.php
+msgid "Users and documents"
+msgstr "Utenti e documenti"
+
+#: includes/class-acsarea-admin.php includes/class-acsarea-frontend.php includes/widgets/class-acsarea-widget-area.php
+msgid "Documents"
+msgstr "Documenti"
+
+#: includes/class-acsarea-admin.php
+msgid "Manage this user's documents"
+msgstr "Gestisci i documenti di questo utente"
+
+#: includes/class-acsarea-admin.php
+msgid "Permission denied."
+msgstr "Permesso negato."
+
+#: includes/class-acsarea-admin.php includes/class-acsarea-download.php includes/class-acsarea-frontend.php
+msgid "Access denied"
+msgstr "Accesso negato"
+
+#: includes/class-acsarea-admin.php
+msgid "Invalid user."
+msgstr "Utente non valido."
+
+#: includes/class-acsarea-admin.php
+msgid "Invalid item."
+msgstr "Elemento non valido."
+
+#: includes/class-acsarea-admin.php
+msgid "Private Documents · Users and documents"
+msgstr "Documenti riservati · Utenti e documenti"
+
+#: includes/class-acsarea-admin.php
+msgid "Add user"
+msgstr "Aggiungi utente"
+
+#: includes/class-acsarea-admin.php
+msgid "Search by name, username or email"
+msgstr "Cerca per nome, username o email"
+
+#: includes/class-acsarea-admin.php includes/class-acsarea-frontend.php
+msgid "Search"
+msgstr "Cerca"
+
+#: includes/class-acsarea-admin.php
+msgid "User"
+msgstr "Utente"
+
+#: includes/class-acsarea-admin.php includes/class-acsarea-frontend.php
+msgid "Email"
+msgstr "Email"
+
+#: includes/class-acsarea-admin.php
+msgid "Role"
+msgstr "Ruolo"
+
+#: includes/class-acsarea-admin.php
+msgid "Manage documents"
+msgstr "Gestisci documenti"
+
+#: includes/class-acsarea-admin.php
+msgid "No users found."
+msgstr "Nessun utente trovato."
+
+#: includes/class-acsarea-admin.php
+#, php-format
+msgid "(%d not uploaded)"
+msgstr "(%d non caricati)"
+
+#: includes/class-acsarea-admin.php
+msgid "Item renamed."
+msgstr "Elemento rinominato."
+
+#: includes/class-acsarea-admin.php
+msgid "Item deleted."
+msgstr "Elemento eliminato."
+
+#: includes/class-acsarea-admin.php
+msgid "Please enter a valid name."
+msgstr "Inserisci un nome valido."
+
+#: includes/class-acsarea-admin.php
+msgid "Please select at least one file to upload."
+msgstr "Seleziona almeno un file da caricare."
+
+#: includes/class-acsarea-admin.php
+msgid "Upload failed"
+msgstr "Caricamento non riuscito"
+
+#: includes/class-acsarea-admin.php
+msgid "User not found."
+msgstr "Utente non trovato."
+
+#: includes/class-acsarea-admin.php
+msgid "No file selected"
+msgstr "Nessun file selezionato"
+
+#: includes/class-acsarea-admin.php
+#, php-format
+msgid "%d files selected"
+msgstr "%d file selezionati"
+
+#: includes/class-acsarea-admin.php
+#, php-format
+msgid "Documents of %s"
+msgstr "Documenti di %s"
+
+#: includes/class-acsarea-admin.php
+msgid "← All users"
+msgstr "← Tutti gli utenti"
+
+#: includes/class-acsarea-admin.php
+msgid "username:"
+msgstr "username:"
+
+#: includes/class-acsarea-admin.php
+msgid "Upload documents"
+msgstr "Carica documenti"
+
+#: includes/class-acsarea-admin.php
+msgid "Choose files"
+msgstr "Scegli i file"
+
+#: includes/class-acsarea-admin.php
+msgid "Upload"
+msgstr "Carica"
+
+#: includes/class-acsarea-admin.php
+#, php-format
+msgid "Maximum size per file: %s. You can select several files at once."
+msgstr "Dimensione massima per file: %s. Puoi selezionare più file insieme."
+
+#: includes/class-acsarea-admin.php
+#, php-format
+msgid "%1$s · uploaded on %2$s"
+msgstr "%1$s · caricato il %2$s"
+
+#: includes/class-acsarea-admin.php includes/class-acsarea-frontend.php
+msgid "Download"
+msgstr "Scarica"
+
+#: includes/class-acsarea-admin.php
+msgid "Rename"
+msgstr "Rinomina"
+
+#: includes/class-acsarea-admin.php
+msgid "Save"
+msgstr "Salva"
+
+#: includes/class-acsarea-admin.php
+msgid "Delete this file?"
+msgstr "Eliminare questo file?"
+
+#: includes/class-acsarea-admin.php
+msgid "Delete"
+msgstr "Elimina"
+
+#: includes/class-acsarea-admin.php
+msgid "There are no documents yet. Upload some above."
+msgstr "Non ci sono ancora documenti. Caricane qualcuno qui sopra."
+
+#: includes/class-acsarea-admin.php
+msgid "Registration, login, documents area and account pages and widgets"
+msgstr "Pagine e widget di registrazione, login, area documenti e account"
+
+#: includes/class-acsarea-admin.php
+msgid "File upload for each user, from the administrator"
+msgstr "Caricamento dei file per ogni utente, dall'amministratore"
+
+#: includes/class-acsarea-admin.php
+msgid "Protected and private downloads"
+msgstr "Download protetto e privato"
+
+#: includes/class-acsarea-admin.php
+msgid "Rename and delete files"
+msgstr "Rinomina ed eliminazione dei file"
+
+#: includes/class-acsarea-admin.php
+msgid "Basic Elementor widgets with some customization"
+msgstr "Widget Elementor di base con qualche personalizzazione"
+
+#: includes/class-acsarea-admin.php
+msgid "Folders and subfolders to organize documents"
+msgstr "Cartelle e sottocartelle per organizzare i documenti"
+
+#: includes/class-acsarea-admin.php
+msgid "Upload of whole folders with drag and drop"
+msgstr "Caricamento di cartelle intere con il trascinamento"
+
+#: includes/class-acsarea-admin.php
+msgid "Move files and folders with drag and drop"
+msgstr "Spostamento di file e cartelle con il trascinamento"
+
+#: includes/class-acsarea-admin.php
+msgid "Bulk actions (move or delete several items at once)"
+msgstr "Azioni multiple (sposta o elimina più elementi insieme)"
+
+#: includes/class-acsarea-admin.php
+msgid "Shared material: files that all registered users can download"
+msgstr "Materiale per tutti: file scaricabili da tutti gli utenti registrati"
+
+#: includes/class-acsarea-admin.php
+msgid "Automatic email to the user when you upload new documents"
+msgstr "Email automatica all'utente quando carichi nuovi documenti"
+
+#: includes/class-acsarea-admin.php
+msgid "Account deletion by the user"
+msgstr "Eliminazione dell'account da parte dell'utente"
+
+#: includes/class-acsarea-admin.php
+msgid "Advanced Elementor styles (colors, fonts, borders, spacing)"
+msgstr "Stili Elementor avanzati (colori, font, bordi, spaziature)"
+
+#: includes/class-acsarea-admin.php
+msgid "Updates and support"
+msgstr "Aggiornamenti e assistenza"
+
+#: includes/class-acsarea-admin.php
+msgid "Upgrade to ACreative Private Document Area Pro"
+msgstr "Passa ad ACreative Private Document Area Pro"
+
+#: includes/class-acsarea-admin.php
+msgid "The Pro version adds the tools to manage many documents and many users faster. Your documents and settings stay where they are when you switch to Pro."
+msgstr "La versione Pro aggiunge gli strumenti per gestire molti documenti e molti utenti in modo più veloce. I tuoi documenti e le tue impostazioni restano al loro posto quando passi alla versione Pro."
+
+#: includes/class-acsarea-admin.php
+msgid "Feature"
+msgstr "Funzione"
+
+#: includes/class-acsarea-admin.php
+msgid "Lite"
+msgstr "Lite"
+
+#: includes/class-acsarea-admin.php
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/class-acsarea-admin.php
+msgid "Discover the Pro version"
+msgstr "Scopri la versione Pro"
+
+#: includes/class-acsarea-admin.php
+msgid "— Select a page —"
+msgstr "— Seleziona una pagina —"
+
+#: includes/class-acsarea-admin.php
+msgid "Private Documents · Settings"
+msgstr "Documenti riservati · Impostazioni"
+
+#: includes/class-acsarea-admin.php
+#, php-format
+msgid "Pages created: %d."
+msgstr "Pagine create: %d."
+
+#: includes/class-acsarea-admin.php
+msgid "No pages to create: they are all already there."
+msgstr "Nessuna pagina da creare: sono già tutte presenti."
+
+#: includes/class-acsarea-admin.php
+msgid "The pages are ready: you can now open them with Elementor."
+msgstr "Le pagine sono pronte: ora puoi aprirle con Elementor."
+
+#: includes/class-acsarea-admin.php
+msgid "Pages"
+msgstr "Pagine"
+
+#: includes/class-acsarea-admin.php
+msgid "On first activation the plugin automatically creates the login, private area, account and registration pages. You can change here which page is used. If a page is missing, the <strong>Create missing pages</strong> button at the bottom of this screen creates it again."
+msgstr "Alla prima attivazione il plugin crea in automatico le pagine di login, area riservata, account e registrazione. Puoi cambiare qui quale pagina usare. Se una pagina manca, il pulsante <strong>Crea le pagine mancanti</strong> in fondo a questa schermata la ricrea."
+
+#: includes/class-acsarea-admin.php
+msgid "Login page"
+msgstr "Pagina di login"
+
+#: includes/class-acsarea-admin.php
+msgid "Shortcode:"
+msgstr "Shortcode:"
+
+#: includes/class-acsarea-admin.php
+msgid "Private area page"
+msgstr "Pagina area riservata"
+
+#: includes/class-acsarea-admin.php
+msgid "User account page"
+msgstr "Pagina account utente"
+
+#: includes/class-acsarea-admin.php
+msgid "Registration page"
+msgstr "Pagina di registrazione"
+
+#: includes/class-acsarea-admin.php
+msgid "Turn it on below, in “Registration”."
+msgstr "Si attiva qui sotto, in «Registrazione»."
+
+#: includes/class-acsarea-admin.php
+msgid "Appearance"
+msgstr "Aspetto"
+
+#: includes/class-acsarea-admin.php
+msgid "Primary color"
+msgstr "Colore principale"
+
+#: includes/class-acsarea-admin.php
+msgid "Used for buttons, links and active boxes."
+msgstr "Usato per pulsanti, link e riquadri attivi."
+
+#: includes/class-acsarea-admin.php
+msgid "Behavior"
+msgstr "Comportamento"
+
+#: includes/class-acsarea-admin.php
+msgid "Admin bar"
+msgstr "Barra di amministrazione"
+
+#: includes/class-acsarea-admin.php
+msgid "Hide the WordPress bar for users who are not editors or administrators"
+msgstr "Nascondi la barra di WordPress agli utenti che non sono redattori o amministratori"
+
+#: includes/class-acsarea-admin.php
+msgid "Backend access"
+msgstr "Accesso al backend"
+
+#: includes/class-acsarea-admin.php
+msgid "Prevent regular users from entering /wp-admin (they are sent back to the private area)"
+msgstr "Impedisci agli utenti semplici di entrare nell'area /wp-admin (vengono rimandati all'area riservata)"
+
+#: includes/class-acsarea-admin.php
+msgid "Data on uninstall"
+msgstr "Dati alla disinstallazione"
+
+#: includes/class-acsarea-admin.php
+msgid "Delete all plugin data (documents and settings) when the plugin is deleted from the Plugins screen. This cannot be undone."
+msgstr "Elimina tutti i dati del plugin (documenti e impostazioni) quando il plugin viene eliminato dalla schermata Plugin. L'operazione non si può annullare."
+
+#: includes/class-acsarea-admin.php
+msgid "Registration"
+msgstr "Registrazione"
+
+#: includes/class-acsarea-admin.php
+msgid "Allow visitors to sign up by themselves (accounts with the “Subscriber” role)"
+msgstr "Consenti ai visitatori di registrarsi da soli (account di tipo «Abbonato»)"
+
+#: includes/class-acsarea-admin.php
+msgid "After signing up, log the user in and take them straight to their area"
+msgstr "Dopo la registrazione fai entrare subito l'utente nella sua area"
+
+#: includes/class-acsarea-admin.php
+msgid "Email me when a new user signs up"
+msgstr "Avvisami via email quando si registra un nuovo utente"
+
+#: includes/class-acsarea-admin.php
+msgid "Folders and subfolders, whole-folder uploads, shared material for all users, bulk actions, automatic emails and much more."
+msgstr "Cartelle e sottocartelle, caricamento di cartelle intere, materiale per tutti gli utenti, azioni multiple, email automatiche e molto altro."
+
+#: includes/class-acsarea-admin.php
+msgid "See what the Pro version includes"
+msgstr "Vedi cosa include la versione Pro"
+
+#: includes/class-acsarea-admin.php
+msgid "In the Elementor panel you will find the <strong>ACreative Private Document Area</strong> category with four widgets: <em>Login</em>, <em>User registration</em>, <em>Documents area</em> and <em>User account</em>. Each one has its own style settings."
+msgstr "Nel pannello di Elementor trovi la categoria <strong>ACreative Private Document Area</strong> con quattro widget: <em>Login</em>, <em>Registrazione utente</em>, <em>Area documenti</em> e <em>Account utente</em>. Ognuno ha le sue impostazioni di stile."
+
+#: includes/class-acsarea-admin.php
+msgid "You can choose how to work: <strong>(1)</strong> let the plugin create ready-made pages with the widget inside, or <strong>(2)</strong> create nothing and add the widgets yourself to any page of the site, dragging them from Elementor. In the second case remember to choose above, in the “Pages” section, which pages you used.<br><br><strong>Create missing pages</strong>: creates only the pages that do not exist yet (login, area, account, registration) and leaves the others untouched.<br><strong>Prepare pages for Elementor</strong>: <strong>warning</strong>, it replaces the content of the pages selected above with the matching widget; you only need it if a page does not open with Elementor."
+msgstr "Puoi scegliere come lavorare: <strong>(1)</strong> far creare al plugin le pagine già pronte con il widget dentro, oppure <strong>(2)</strong> non creare nulla e inserire tu i widget in qualsiasi pagina del sito, trascinandoli da Elementor. Nel secondo caso ricordati di scegliere qui sopra, nella sezione «Pagine», quali pagine hai usato.<br><br><strong>Crea le pagine mancanti</strong>: crea solo le pagine che non esistono ancora (login, area, account, registrazione) e non tocca le altre.<br><strong>Prepara le pagine per Elementor</strong>: <strong>attenzione</strong>, sostituisce il contenuto delle pagine selezionate sopra con il widget corrispondente; serve solo se una pagina non si apre con Elementor."
+
+#: includes/class-acsarea-admin.php
+msgid "The content of the selected pages will be replaced with the widgets. Continue?"
+msgstr "Il contenuto delle pagine selezionate verrà sostituito con i widget. Continuare?"
+
+#: includes/class-acsarea-admin.php
+msgid "Prepare pages for Elementor"
+msgstr "Prepara le pagine per Elementor"
+
+#: includes/class-acsarea-admin.php
+msgid "Create missing pages"
+msgstr "Crea le pagine mancanti"
+
+#: includes/class-acsarea-admin.php
+msgid "File security"
+msgstr "Sicurezza dei file"
+
+#: includes/class-acsarea-admin.php
+#, php-format
+msgid "Documents are stored in %s with random names and can only be downloaded through the plugin, which checks that the file belongs to the logged-in user."
+msgstr "I documenti vengono salvati in %s con nomi casuali e sono scaricabili solo passando dal plugin, che verifica che il file appartenga all'utente collegato."
+
+#: includes/class-acsarea-admin.php
+msgid "If your server uses <strong>Nginx</strong> (and not Apache), ask your hosting provider to block direct access to <code>/wp-content/uploads/acsarea-private/</code>."
+msgstr "Se il tuo server usa <strong>Nginx</strong> (e non Apache), chiedi al tuo hosting di bloccare l'accesso diretto a <code>/wp-content/uploads/acsarea-private/</code>."
+
+#: includes/class-acsarea-admin.php
+#, php-format
+msgid "%d file uploaded"
+msgid_plural "%d files uploaded"
+msgstr[0] "%d file caricato"
+msgstr[1] "%d file caricati"
+
+#: includes/class-acsarea-download.php
+msgid "This download link has expired. Please go back, reload the page and try again."
+msgstr "Questo link di download è scaduto. Torna indietro, ricarica la pagina e riprova."
+
+#: includes/class-acsarea-download.php
+msgid "Link expired"
+msgstr "Link scaduto"
+
+#: includes/class-acsarea-download.php
+msgid "File not found."
+msgstr "File non trovato."
+
+#: includes/class-acsarea-download.php
+msgid "Not found"
+msgstr "Non trovato"
+
+#: includes/class-acsarea-download.php
+msgid "You do not have permission to access this file."
+msgstr "Non hai il permesso di accedere a questo file."
+
+#: includes/class-acsarea-download.php
+msgid "File not available."
+msgstr "File non disponibile."
+
+#: includes/class-acsarea-elementor.php
+msgid "ACreative Private Document Area"
+msgstr "ACreative Private Document Area"
+
+#: includes/class-acsarea-frontend.php
+msgid "Incorrect username or password."
+msgstr "Username o password non corretti."
+
+#: includes/class-acsarea-frontend.php
+msgid "Please enter your username and password."
+msgstr "Inserisci username e password."
+
+#: includes/class-acsarea-frontend.php
+msgid "The email address is not valid."
+msgstr "L'indirizzo email non è valido."
+
+#: includes/class-acsarea-frontend.php
+msgid "This email address is already used by another account."
+msgstr "Questo indirizzo email è già in uso da un altro account."
+
+#: includes/class-acsarea-frontend.php
+msgid "The current password is incorrect."
+msgstr "La password attuale non è corretta."
+
+#: includes/class-acsarea-frontend.php
+msgid "The two new passwords do not match."
+msgstr "Le due nuove password non coincidono."
+
+#: includes/class-acsarea-frontend.php
+msgid "The new password must be at least 8 characters long."
+msgstr "La nuova password deve avere almeno 8 caratteri."
+
+#: includes/class-acsarea-frontend.php
+msgid "Something went wrong. Please try again."
+msgstr "Si è verificato un errore. Riprova."
+
+#: includes/class-acsarea-frontend.php
+msgid "Your session has expired. Please reload the page and try again."
+msgstr "La sessione è scaduta. Ricarica la pagina e riprova."
+
+#: includes/class-acsarea-frontend.php
+msgid "Your details have been updated."
+msgstr "Dati aggiornati correttamente."
+
+#: includes/class-acsarea-frontend.php
+msgid "Your password has been updated."
+msgstr "Password aggiornata correttamente."
+
+#: includes/class-acsarea-frontend.php
+msgid "You have been logged out."
+msgstr "Ti sei disconnesso correttamente."
+
+#: includes/class-acsarea-frontend.php
+msgid "Registration complete! You can now log in with your credentials."
+msgstr "Registrazione completata! Ora puoi accedere con le tue credenziali."
+
+#: includes/class-acsarea-frontend.php
+msgid "Registration is currently not available."
+msgstr "Le registrazioni al momento non sono disponibili."
+
+#: includes/class-acsarea-frontend.php
+msgid "Please fill in all required fields."
+msgstr "Compila tutti i campi obbligatori."
+
+#: includes/class-acsarea-frontend.php
+msgid "The username is not valid: use only letters, numbers and the symbols . _ - @"
+msgstr "Lo username non è valido: usa solo lettere, numeri e i simboli . _ - @"
+
+#: includes/class-acsarea-frontend.php
+msgid "This username is already taken. Please choose another one."
+msgstr "Questo username è già in uso. Scegline un altro."
+
+#: includes/class-acsarea-frontend.php
+msgid "You must accept the privacy policy to register."
+msgstr "Per registrarti devi accettare l'informativa sulla privacy."
+
+#: includes/class-acsarea-frontend.php
+msgid "Too many attempts in a short time. Please try again later."
+msgstr "Troppi tentativi ravvicinati. Riprova tra un po'."
+
+#: includes/class-acsarea-frontend.php
+msgid "Private area"
+msgstr "Area riservata"
+
+#: includes/class-acsarea-frontend.php
+msgid "To view this content you need to log in with your credentials."
+msgstr "Per visualizzare questo contenuto devi accedere con le tue credenziali."
+
+#: includes/class-acsarea-frontend.php includes/widgets/class-acsarea-widget-login.php
+msgid "Enter your credentials to access your private area."
+msgstr "Inserisci le tue credenziali per accedere alla tua area riservata."
+
+#: includes/class-acsarea-frontend.php
+msgid "You are already logged in"
+msgstr "Sei già connesso"
+
+#: includes/class-acsarea-frontend.php
+#, php-format
+msgid "You are logged in as <strong>%s</strong>."
+msgstr "Hai effettuato l'accesso come <strong>%s</strong>."
+
+#: includes/class-acsarea-frontend.php
+msgid "Go to your area"
+msgstr "Vai alla tua area"
+
+#: includes/class-acsarea-frontend.php
+msgid "Log out"
+msgstr "Esci"
+
+#: includes/class-acsarea-frontend.php
+msgid "Username or email"
+msgstr "Username o email"
+
+#: includes/class-acsarea-frontend.php
+msgid "Password"
+msgstr "Password"
+
+#: includes/class-acsarea-frontend.php
+msgid "Show or hide the password"
+msgstr "Mostra o nascondi la password"
+
+#: includes/class-acsarea-frontend.php
+msgid "Remember me"
+msgstr "Ricordami"
+
+#: includes/class-acsarea-frontend.php
+msgid "Forgot your password?"
+msgstr "Password dimenticata?"
+
+#: includes/class-acsarea-frontend.php
+msgid "Don't have an account?"
+msgstr "Non hai un account?"
+
+#: includes/class-acsarea-frontend.php includes/widgets/class-acsarea-widget-area.php
+msgid "My documents"
+msgstr "I miei documenti"
+
+#: includes/class-acsarea-frontend.php
+#, php-format
+msgid "Hello <strong>%s</strong>, here are the documents reserved for you."
+msgstr "Ciao <strong>%s</strong>, qui trovi i documenti riservati a te."
+
+#: includes/class-acsarea-frontend.php
+msgid "Search documents…"
+msgstr "Cerca nei documenti…"
+
+#: includes/class-acsarea-frontend.php
+msgid "View"
+msgstr "Vista"
+
+#: includes/class-acsarea-frontend.php
+msgid "Grid view"
+msgstr "Vista a griglia"
+
+#: includes/class-acsarea-frontend.php
+msgid "List view"
+msgstr "Vista a elenco"
+
+#: includes/class-acsarea-frontend.php
+#, php-format
+msgid "Download %s"
+msgstr "Scarica %s"
+
+#: includes/class-acsarea-frontend.php
+msgid "No documents match your search."
+msgstr "Nessun documento corrisponde alla ricerca."
+
+#: includes/class-acsarea-frontend.php
+msgid "There are no documents for you yet."
+msgstr "Non ci sono ancora documenti per te."
+
+#: includes/class-acsarea-frontend.php includes/widgets/class-acsarea-widget-register.php
+msgid "Create your account"
+msgstr "Crea il tuo account"
+
+#: includes/class-acsarea-frontend.php includes/widgets/class-acsarea-widget-register.php
+msgid "Fill in the fields to sign up and access your private area."
+msgstr "Compila i campi per registrarti e accedere alla tua area riservata."
+
+#: includes/class-acsarea-frontend.php
+msgid "You are already registered"
+msgstr "Sei già registrato"
+
+#: includes/class-acsarea-frontend.php
+msgid "Registration not available"
+msgstr "Registrazione non disponibile"
+
+#: includes/class-acsarea-frontend.php
+msgid "Registration is currently closed. If you already have an account you can log in, otherwise please contact the administrator."
+msgstr "Al momento le registrazioni sono chiuse. Se hai già un account puoi accedere, altrimenti contatta l'amministratore."
+
+#: includes/class-acsarea-frontend.php
+msgid "Leave this field empty"
+msgstr "Lascia vuoto questo campo"
+
+#: includes/class-acsarea-frontend.php
+msgid "First name"
+msgstr "Nome"
+
+#: includes/class-acsarea-frontend.php
+msgid "Last name"
+msgstr "Cognome"
+
+#: includes/class-acsarea-frontend.php
+msgid "Username"
+msgstr "Username"
+
+#: includes/class-acsarea-frontend.php
+msgid "Password (at least 8 characters)"
+msgstr "Password (almeno 8 caratteri)"
+
+#: includes/class-acsarea-frontend.php
+msgid "Repeat password"
+msgstr "Ripeti la password"
+
+#: includes/class-acsarea-frontend.php
+#, php-format
+msgid "I have read and accept the %s"
+msgstr "Ho letto e accetto l'%s"
+
+#: includes/class-acsarea-frontend.php
+msgid "privacy policy"
+msgstr "informativa sulla privacy"
+
+#: includes/class-acsarea-frontend.php
+msgid "I have read and accept the privacy policy"
+msgstr "Ho letto e accetto l'informativa sulla privacy"
+
+#: includes/class-acsarea-frontend.php
+msgid "Already have an account?"
+msgstr "Hai già un account?"
+
+#: includes/class-acsarea-frontend.php includes/widgets/class-acsarea-widget-account.php
+msgid "Manage your personal details and password."
+msgstr "Gestisci i tuoi dati personali e la password."
+
+#: includes/class-acsarea-frontend.php
+msgid "Personal details"
+msgstr "Dati personali"
+
+#: includes/class-acsarea-frontend.php
+msgid "Change password"
+msgstr "Cambia password"
+
+#: includes/class-acsarea-frontend.php
+msgid "Leave these fields empty if you do not want to change your password."
+msgstr "Lascia vuoti questi campi se non vuoi cambiare la password."
+
+#: includes/class-acsarea-frontend.php
+msgid "Current password"
+msgstr "Password attuale"
+
+#: includes/class-acsarea-frontend.php
+msgid "New password"
+msgstr "Nuova password"
+
+#: includes/class-acsarea-frontend.php
+msgid "Confirm new password"
+msgstr "Conferma nuova password"
+
+#: includes/class-acsarea-frontend.php
+msgid "Save changes"
+msgstr "Salva modifiche"
+
+#: includes/class-acsarea-frontend.php
+msgid "You need to log in."
+msgstr "Devi effettuare l'accesso."
+
+#: includes/widgets/class-acsarea-widget-account.php
+msgid "User account"
+msgstr "Account utente"
+
+#: includes/widgets/class-acsarea-widget-account.php includes/widgets/class-acsarea-widget-area.php includes/widgets/class-acsarea-widget-login.php includes/widgets/class-acsarea-widget-register.php
+msgid "Content"
+msgstr "Contenuto"
+
+#: includes/widgets/class-acsarea-widget-account.php includes/widgets/class-acsarea-widget-area.php includes/widgets/class-acsarea-widget-login.php includes/widgets/class-acsarea-widget-register.php
+msgid "Title"
+msgstr "Titolo"
+
+#: includes/widgets/class-acsarea-widget-account.php includes/widgets/class-acsarea-widget-login.php includes/widgets/class-acsarea-widget-register.php
+msgid "Subtitle"
+msgstr "Sottotitolo"
+
+#: includes/widgets/class-acsarea-widget-account.php includes/widgets/class-acsarea-widget-login.php includes/widgets/class-acsarea-widget-register.php
+msgid "Box"
+msgstr "Riquadro"
+
+#: includes/widgets/class-acsarea-widget-account.php includes/widgets/class-acsarea-widget-area.php includes/widgets/class-acsarea-widget-login.php includes/widgets/class-acsarea-widget-register.php
+msgid "Background color"
+msgstr "Colore di sfondo"
+
+#: includes/widgets/class-acsarea-widget-account.php includes/widgets/class-acsarea-widget-login.php includes/widgets/class-acsarea-widget-register.php
+msgid "Padding"
+msgstr "Spaziatura interna"
+
+#: includes/widgets/class-acsarea-widget-account.php includes/widgets/class-acsarea-widget-area.php includes/widgets/class-acsarea-widget-login.php includes/widgets/class-acsarea-widget-register.php
+msgid "Rounded corners"
+msgstr "Angoli arrotondati"
+
+#: includes/widgets/class-acsarea-widget-account.php includes/widgets/class-acsarea-widget-area.php includes/widgets/class-acsarea-widget-login.php includes/widgets/class-acsarea-widget-register.php
+msgid "Texts"
+msgstr "Testi"
+
+#: includes/widgets/class-acsarea-widget-account.php includes/widgets/class-acsarea-widget-area.php includes/widgets/class-acsarea-widget-login.php includes/widgets/class-acsarea-widget-register.php
+msgid "Title color"
+msgstr "Colore del titolo"
+
+#: includes/widgets/class-acsarea-widget-account.php includes/widgets/class-acsarea-widget-area.php includes/widgets/class-acsarea-widget-login.php includes/widgets/class-acsarea-widget-register.php
+msgid "Subtitle color"
+msgstr "Colore del sottotitolo"
+
+#: includes/widgets/class-acsarea-widget-account.php includes/widgets/class-acsarea-widget-area.php includes/widgets/class-acsarea-widget-login.php includes/widgets/class-acsarea-widget-register.php
+msgid "Buttons"
+msgstr "Pulsanti"
+
+#: includes/widgets/class-acsarea-widget-account.php includes/widgets/class-acsarea-widget-area.php includes/widgets/class-acsarea-widget-login.php includes/widgets/class-acsarea-widget-register.php
+msgid "Text color"
+msgstr "Colore del testo"
+
+#: includes/widgets/class-acsarea-widget-account.php includes/widgets/class-acsarea-widget-area.php includes/widgets/class-acsarea-widget-login.php includes/widgets/class-acsarea-widget-register.php
+msgid "Background on hover"
+msgstr "Sfondo al passaggio del mouse"
+
+#: includes/widgets/class-acsarea-widget-area.php
+msgid "Documents area"
+msgstr "Area documenti"
+
+#: includes/widgets/class-acsarea-widget-area.php
+msgid "Initial view"
+msgstr "Vista iniziale"
+
+#: includes/widgets/class-acsarea-widget-area.php
+msgid "Grid"
+msgstr "Griglia"
+
+#: includes/widgets/class-acsarea-widget-area.php
+msgid "List"
+msgstr "Elenco"
+
+#: includes/widgets/class-acsarea-widget-area.php
+msgid "Show search"
+msgstr "Mostra la ricerca"
+
+#: includes/widgets/class-acsarea-widget-area.php includes/widgets/class-acsarea-widget-register.php
+msgid "Yes"
+msgstr "Sì"
+
+#: includes/widgets/class-acsarea-widget-area.php includes/widgets/class-acsarea-widget-register.php
+msgid "No"
+msgstr "No"
+
+#: includes/widgets/class-acsarea-widget-area.php
+msgid "Show the “My account” button"
+msgstr "Mostra il pulsante «Il mio account»"
+
+#: includes/widgets/class-acsarea-widget-area.php
+msgid "Show the “Log out” button"
+msgstr "Mostra il pulsante «Esci»"
+
+#: includes/widgets/class-acsarea-widget-area.php
+msgid "Name color"
+msgstr "Colore dei nomi"
+
+#: includes/widgets/class-acsarea-widget-login.php
+msgid "Login"
+msgstr "Login"
+
+#: includes/widgets/class-acsarea-widget-login.php includes/widgets/class-acsarea-widget-register.php
+msgid "Button text"
+msgstr "Testo del pulsante"
+
+#: includes/widgets/class-acsarea-widget-login.php
+msgid "After login go to (URL, optional)"
+msgstr "Dopo l'accesso vai a (indirizzo, facoltativo)"
+
+#: includes/widgets/class-acsarea-widget-register.php
+msgid "User registration"
+msgstr "Registrazione utente"
+
+#: includes/widgets/class-acsarea-widget-register.php
+msgid "Ask for first and last name"
+msgstr "Chiedi nome e cognome"
+
+#: includes/widgets/class-acsarea-widget-register.php
+msgid "Privacy policy checkbox"
+msgstr "Casella per l'informativa privacy"
+
+#: includes/widgets/class-acsarea-widget-register.php
+msgid "Registration is turned on from <strong>Private Documents → Settings → Registration</strong>."
+msgstr "Le registrazioni si attivano da <strong>Documenti riservati → Impostazioni → Registrazione</strong>."
+
+#: includes/widgets/class-acsarea-widget-register.php
+msgid "Label color"
+msgstr "Colore delle etichette"
+
+#: includes/widgets/class-acsarea-widget-register.php
+msgid "Labels"
+msgstr "Etichette"
+

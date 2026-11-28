@@ -1,0 +1,40 @@
+/* Area Riservata Pro - passo 2 (amministrazione) */
+
+/* Barra azioni multiple */
+.arp-a-bulk {
+	display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+	margin: 0 0 10px; padding: 10px 14px;
+	background: #fff; border: 1px solid #dcdcde; border-radius: 8px;
+}
+.arp-a-selall { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
+.arp-a-count { color: #646970; }
+.arp-a-bulk-actions { margin-left: auto; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.arp-a-bulk-del.button { color: #b32d2e; border-color: #b32d2e; }
+.arp-a-bulk-del.button:hover:not(:disabled) { background: #b32d2e; color: #fff; }
+
+/* Righe */
+.arp-a-chk { display: flex; align-items: center; margin: 0; }
+.arp-a-item.is-selected { background: #f0f6fc; }
+.arp-a-item[draggable="true"] { cursor: grab; }
+.arp-a-item.is-dragging { opacity: .4; }
+.arp-a-item.is-drop,
+.arp-a-crumbs a.is-drop {
+	outline: 2px dashed #2271b1; outline-offset: -2px; background: #f0f6fc; border-radius: 4px;
+}
+
+/* Zona di caricamento */
+.arp-a-drop {
+	margin: 0 0 16px; padding: 22px; text-align: center;
+	background: #fff; border: 2px dashed #b4b9be; border-radius: 10px;
+	transition: border-color .15s, background .15s;
+}
+.arp-a-drop-in { display: flex; flex-direction: column; gap: 4px; color: #50575e; }
+.arp-a-drop-in strong { font-size: 15px; color: #1d2327; }
+body.arp-dragging-files .arp-a-drop { border-color: #2271b1; }
+.arp-a-drop.is-over { border-color: #2271b1; background: #f0f6fc; }
+.arp-a-drop.is-busy .arp-a-drop-in { display: none; }
+
+.arp-a-prog-bar { height: 8px; max-width: 420px; margin: 4px auto 8px; background: #e0e0e0; border-radius: 99px; overflow: hidden; }
+.arp-a-prog-bar i { display: block; width: 0; height: 100%; background: #2271b1; transition: width .15s; }
+.arp-a-msg { min-height: 18px; font-size: 13px; color: #50575e; }
+.arp-a-msg.is-error { color: #b32d2e; }
